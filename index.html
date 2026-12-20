@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Liste des pizzas | Pizzeria de Mbappe</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="index.mjs"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Pizzeria de Mbappe</a>
+            <nav aria-label="Navigation principale">
+                <a class="nav-link" href="index.html" aria-current="page">Notre carte</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container page">
+        <section class="intro">
+            <h1>Liste des pizzas</h1>
+            <p>Découvrez nos pizzas et leurs ingrédients. Bon match et bon appétit !</p>
+            <button type="button" class="btn btn-outline-success" id="pizza-match" disabled>⚽ Pizza du match (au hasard)</button>
+        </section>
+
+        <div class="filter-bar">
+            <div class="search">
+                <label for="search">Rechercher une pizza ou un ingrédient</label>
+                <input type="search" class="form-control" id="search" placeholder="Ex. mozzarella, basilic…" disabled>
+            </div>
+            <p id="count" class="result-count" aria-live="polite"></p>
+        </div>
+        <p id="status" class="status" role="status">Chargement des pizzas…</p>
+        <div id="pizzas" class="row g-4" aria-label="Pizzas"></div>
+    </main>
+    <footer class="site-footer"><div class="container">Pizzeria de Mbappe · Projet Web dynamique<br><small>Version de démonstration avec les données exportées de Django. <a href="https://github.com/Zihan1177/projet-pizzas">Code source du projet</a>.</small></div></footer>
+</body>
+</html>
