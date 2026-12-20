@@ -1,6 +1,8 @@
+**[Voir la démonstration en ligne](https://pizzeria-de-mbappe-l2.earlypage128.chatgpt.site/)**
+
 **[Télécharger le projet complet (ZIP)](projet-pizzas.zip)**
 
-Décompresser l’archive avant de suivre les instructions ci-dessous.
+Décompresser l’archive avant de suivre les instructions ci-dessous. La démonstration en ligne utilise les données JSON exportées depuis l’API Django.
 
 # Projet Web dynamique — Pizzas
 
@@ -61,7 +63,7 @@ Ouvrir http://127.0.0.1:5500/index.html. Les deux serveurs doivent fonctionner s
 4. Le client lit la réponse avec `response.json()` et crée les cartes HTML.
 5. Le lien d'une carte contient `pizza.html?id=1` (par exemple). La fiche lit l'identifiant avec `URLSearchParams` et appelle la route API correspondante.
 
-CORS autorise les requêtes provenant des deux adresses locales du serveur client. La recherche filtre les pizzas déjà récupérées selon leur nom et leurs ingrédients.
+CORS autorise les requêtes provenant des deux adresses locales du serveur client. La recherche filtre les pizzas déjà récupérées selon leur nom et leurs ingrédients. Le bouton « Pizza du match » choisit une pizza au hasard avec Math.random() et ouvre sa fiche.
 
 ## Vérifications
 
@@ -69,6 +71,7 @@ CORS autorise les requêtes provenant des deux adresses locales du serveur clien
 - La liste est générée à partir de l’API.
 - Chaque lien mène à une fiche de détail avec nom, illustration et ingrédients.
 - Le retour à la liste fonctionne.
+- Le bouton « Pizza du match » ouvre une pizza choisie au hasard.
 - La recherche gère les accents et le résultat vide.
 - Une URL sans identifiant ou avec un identifiant inexistant affiche une erreur.
 - Si l’API est arrêtée, le client affiche un message d’erreur.
