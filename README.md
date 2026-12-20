@@ -1,4 +1,4 @@
-**[Voir la démonstration en ligne](https://pizzeria-de-mbappe-l2.earlypage128.chatgpt.site/)**
+**[Voir la démonstration en ligne](https://zihan1177.github.io/projet-pizzas/)**
 
 **[Télécharger le projet complet (ZIP)](projet-pizzas.zip)**
 
