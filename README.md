@@ -1,3 +1,7 @@
+**[Télécharger le projet complet (ZIP)](projet-pizzas.zip)**
+
+Décompresser l’archive avant de suivre les instructions ci-dessous.
+
 # Projet Web dynamique — Pizzas
 
 Un projet de L2 basé sur Django REST Framework et un client HTML, CSS, Bootstrap et JavaScript natif.
